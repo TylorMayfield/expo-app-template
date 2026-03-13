@@ -9,7 +9,7 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "@react-native-firebase/analytics": "^23.8.6",
+    "@react-native-firebase/analytics": "^23.8.8",
     "@react-native-firebase/app": "^23.8.6",
     "expo": "~55.0.2",
     "expo-dev-client": "~55.0.9",
