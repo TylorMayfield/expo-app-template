@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@react-native-firebase/analytics": "^23.8.6",
-    "@react-native-firebase/app": "^23.8.6",
+    "@react-native-firebase/app": "^23.8.8",
     "expo": "~55.0.2",
     "expo-dev-client": "~55.0.9",
     "expo-sqlite": "~55.0.10",
